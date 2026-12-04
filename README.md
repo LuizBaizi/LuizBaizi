@@ -1,4 +1,4 @@
-# Olá! Eu sou o Luiz Fernando! 👋
+# Olá! Eu sou o Luiz Fernando! 
 
 Desenvolvedor de Software | PHP Developer
 
@@ -8,7 +8,7 @@ Desenvolvedor de Software | PHP Developer
 
 ---
 
-### 👨‍💻 Sobre mim
+###  Sobre mim
 
 Sou Desenvolvedor de Software, formado em **Análise e Desenvolvimento de Sistemas pela UniBrasil**.
 
@@ -18,32 +18,7 @@ Também sou idealizador e desenvolvedor do **SISCvet**, um sistema de gestão ve
 
 Gosto de transformar ideias em soluções funcionais, aprender novas tecnologias e desenvolver sistemas que resolvam problemas reais.
 
-### 🚀 Tecnologias e ferramentas
-
-**Back-end**
-- PHP
-- CodeIgniter 4
-- Laravel
-
-**Front-end**
-- JavaScript
-- jQuery
-- HTML5
-- CSS3
-- Bootstrap
-
-**Banco de dados**
-- MariaDB
-- MySQL
-- PostgreSQL
-
-**Ferramentas**
-- Git e GitHub
-- Visual Studio Code
-- Navicat
-- Laragon
-
-### 💼 Projetos em destaque
+### Projetos em destaque
 
 **SISCvet — Sistema de Gestão Veterinária**
 
@@ -51,13 +26,7 @@ Sistema próprio em desenvolvimento, com arquitetura multi-clínicas, controle d
 
 🌐 [Acesse o SISCvet](https://siscvet.com.br)
 
-### 📊 Estatísticas do GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LuizBaizi&show_icons=true&theme=dark&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LuizBaizi&layout=compact&theme=dark)
-
-### 💻 Tecnologias que utilizo
+### Tecnologias que utilizo
 
 <div>
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
